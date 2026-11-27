@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Informasi dan jadwal sesi kelas bahasa LanguageClass"
+    />
+    <title>Informasi Kelas — LanguageClass</title>
+    <link rel="stylesheet" href="css/informasi.css" />
+    <script src="js/informasi.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Navigasi utama">
+        <a class="brand" href="index.html">Language<span>Class.</span></a>
+        <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+        <label
+          class="nav-toggle-label"
+          for="nav-toggle"
+          aria-label="Buka navigasi"
+        >
+          <span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="informasi.html">Informasi Kelas</a></li>
+          <li><a href="pendaftaran.html">Pendaftaran</a></li>
+          <li><a href="login.html">Login Peserta</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-inner">
+          <p class="eyebrow">EXPLORE OUR PROGRAM</p>
+          <h1>Find the class<br /><em>that fits you.</em></h1>
+          <p>
+            Kenali pilihan program, tentukan tingkat kemampuan, lalu temukan
+            sesi belajar yang sesuai dengan kebutuhanmu.
+          </p>
+          <div class="breadcrumb">
+            <a href="index.html">Home</a><span>/</span>
+            <span>Informasi Kelas</span>
+          </div>
+        </div>
+      </section>
+      <section class="program-section container">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">OUR PROGRAM</p>
+            <h2>Four languages.<br /><em>Three learning levels.</em></h2>
+          </div>
+          <p>
+            LanguageClass menyediakan empat pilihan bahasa dengan tiga tingkat
+            pembelajaran. Pilih kombinasi yang paling sesuai dengan kemampuanmu.
+          </p>
+        </div>
+        <div class="language-overview">
+          <article>
+            <span>01</span><strong>English</strong><small>Bahasa Inggris</small>
+          </article>
+          <article>
+            <span>02</span><strong>Japanese</strong><small>Bahasa Jepang</small>
+          </article>
+          <article>
+            <span>03</span><strong>German</strong><small>Bahasa Jerman</small>
+          </article>
+          <article>
+            <span>04</span><strong>Mandarin</strong
+            ><small>Bahasa Mandarin</small>
+          </article>
+        </div>
+      </section>
+      <section class="levels-band">
+        <div class="container">
+          <p class="eyebrow">LEARNING LEVELS</p>
+          <div class="level-columns">
+            <div>
+              <span>01</span>
+              <h3>Beginner</h3>
+              <p>Untuk peserta yang baru mulai mengenal bahasa.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <h3>Elementary</h3>
+              <p>Untuk peserta yang memahami dasar dan ingin berkembang.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <h3>Intermediate</h3>
+              <p>
+                Untuk peserta yang ingin meningkatkan kelancaran komunikasi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sessions-section container" id="daftar-sesi">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FIND YOUR SESSION</p>
+            <h2>Explore available <em>classes.</em></h2>
+          </div>
+          <p>
+            Gunakan filter bahasa dan tingkat untuk menampilkan sesi yang kamu
+            cari.
+          </p>
+        </div>
+        <form class="filter-panel" id="filter-form">
+          <div class="filter-field">
+            <label for="language-filter">Pilih bahasa</label
+            ><select id="language-filter" name="language">
+              <option value="Semua">Semua bahasa</option>
+              <option value="Inggris">Inggris</option>
+              <option value="Jepang">Jepang</option>
+              <option value="Jerman">Jerman</option>
+              <option value="Mandarin">Mandarin</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="level-filter">Tingkat kemampuan</label
+            ><select id="level-filter" name="level">
+              <option value="Semua">Semua tingkat</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Elementary">Elementary</option>
+              <option value="Intermediate">Intermediate</option>
+            </select>
+          </div>
+          <button class="button button-primary" type="submit">
+            Terapkan Filter</button
+          ><button class="reset-button" type="reset">Reset</button>
+        </form>
+        <div class="result-heading">
+          <p id="result-count" aria-live="polite">Menampilkan seluruh sesi</p>
+        </div>
+        <div class="session-grid" id="session-list">
+          <article
+            class="session-card"
+            data-language="Inggris"
+            data-level="Beginner"
+          >
+            <div class="session-card-top">
+              <span>ENGLISH</span><span>LC / 01</span>
+            </div>
+            <h3>English Foundation</h3>
+            <p class="session-level">Beginner</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Senin</strong></p>
+              <p><span>Waktu</span><strong>16.00–17.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang A</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Inggris&tingkat=Beginner"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Inggris"
+            data-level="Elementary"
+          >
+            <div class="session-card-top">
+              <span>ENGLISH</span><span>LC / 02</span>
+            </div>
+            <h3>Everyday Conversation</h3>
+            <p class="session-level">Elementary</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Rabu</strong></p>
+              <p><span>Waktu</span><strong>16.00–17.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang A</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Inggris&tingkat=Elementary"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Inggris"
+            data-level="Intermediate"
+          >
+            <div class="session-card-top">
+              <span>ENGLISH</span><span>LC / 03</span>
+            </div>
+            <h3>Confident Speaking</h3>
+            <p class="session-level">Intermediate</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Jumat</strong></p>
+              <p><span>Waktu</span><strong>16.00–17.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang A</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Inggris&tingkat=Intermediate"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Jepang"
+            data-level="Beginner"
+          >
+            <div class="session-card-top">
+              <span>JAPANESE</span><span>LC / 04</span>
+            </div>
+            <h3>Japanese First Steps</h3>
+            <p class="session-level">Beginner</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Selasa</strong></p>
+              <p><span>Waktu</span><strong>16.00–17.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang B</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Jepang&tingkat=Beginner"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Jepang"
+            data-level="Elementary"
+          >
+            <div class="session-card-top">
+              <span>JAPANESE</span><span>LC / 05</span>
+            </div>
+            <h3>Japanese Daily Talk</h3>
+            <p class="session-level">Elementary</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Kamis</strong></p>
+              <p><span>Waktu</span><strong>16.00–17.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang B</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Jepang&tingkat=Elementary"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Jepang"
+            data-level="Intermediate"
+          >
+            <div class="session-card-top">
+              <span>JAPANESE</span><span>LC / 06</span>
+            </div>
+            <h3>Japanese Communication</h3>
+            <p class="session-level">Intermediate</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Sabtu</strong></p>
+              <p><span>Waktu</span><strong>09.00–10.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang B</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Jepang&tingkat=Intermediate"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Jerman"
+            data-level="Beginner"
+          >
+            <div class="session-card-top">
+              <span>GERMAN</span><span>LC / 07</span>
+            </div>
+            <h3>German Basics</h3>
+            <p class="session-level">Beginner</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Senin</strong></p>
+              <p><span>Waktu</span><strong>18.00–19.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang C</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Jerman&tingkat=Beginner"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Jerman"
+            data-level="Elementary"
+          >
+            <div class="session-card-top">
+              <span>GERMAN</span><span>LC / 08</span>
+            </div>
+            <h3>German in Practice</h3>
+            <p class="session-level">Elementary</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Rabu</strong></p>
+              <p><span>Waktu</span><strong>18.00–19.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang C</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Jerman&tingkat=Elementary"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Jerman"
+            data-level="Intermediate"
+          >
+            <div class="session-card-top">
+              <span>GERMAN</span><span>LC / 09</span>
+            </div>
+            <h3>German Conversation</h3>
+            <p class="session-level">Intermediate</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Jumat</strong></p>
+              <p><span>Waktu</span><strong>18.00–19.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang C</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Jerman&tingkat=Intermediate"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Mandarin"
+            data-level="Beginner"
+          >
+            <div class="session-card-top">
+              <span>MANDARIN</span><span>LC / 10</span>
+            </div>
+            <h3>Mandarin First Words</h3>
+            <p class="session-level">Beginner</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Selasa</strong></p>
+              <p><span>Waktu</span><strong>18.00–19.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang D</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Mandarin&tingkat=Beginner"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Mandarin"
+            data-level="Elementary"
+          >
+            <div class="session-card-top">
+              <span>MANDARIN</span><span>LC / 11</span>
+            </div>
+            <h3>Mandarin Daily Conversation</h3>
+            <p class="session-level">Elementary</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Kamis</strong></p>
+              <p><span>Waktu</span><strong>18.00–19.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang D</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Mandarin&tingkat=Elementary"
+              >Pilih sesi ↗</a
+            >
+          </article>
+          <article
+            class="session-card"
+            data-language="Mandarin"
+            data-level="Intermediate"
+          >
+            <div class="session-card-top">
+              <span>MANDARIN</span><span>LC / 12</span>
+            </div>
+            <h3>Mandarin Communication</h3>
+            <p class="session-level">Intermediate</p>
+            <div class="session-details">
+              <p><span>Hari</span><strong>Sabtu</strong></p>
+              <p><span>Waktu</span><strong>11.00–12.30 WITA</strong></p>
+              <p><span>Lokasi</span><strong>Ruang D</strong></p>
+            </div>
+            <a href="pendaftaran.html?bahasa=Mandarin&tingkat=Intermediate"
+              >Pilih sesi ↗</a
+            >
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>
+          Tidak ada sesi yang cocok. Silakan ubah pilihan filter.
+        </p>
+      </section>
+      <section class="registration-cta">
+        <div class="container cta-inner">
+          <div>
+            <p class="eyebrow">TAKE THE NEXT STEP</p>
+            <h2>Found your class?</h2>
+            <p>
+              Lanjutkan ke halaman pendaftaran untuk memilih sesi belajarmu.
+            </p>
+          </div>
+          <a class="button button-light" href="pendaftaran.html"
+            >Daftar Kelas ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="index.html">Language<span>Class.</span></a>
+        <p>Learn a language. Open a world.</p>
+        <span>© 2026 LanguageClass — Project Website</span>
+      </div>
+    </footer>
+  </body>
+</html>
