@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar sebagai peserta LanguageClass.">
+  <title>Pendaftaran — LanguageClass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/pendaftaran.css">
+  <script src="js/pendaftaran.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="LanguageClass, kembali ke Home">
+      <span class="brand-mark">L.</span>
+      <span>Language<span class="brand-light">Class</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Home</a>
+      <a href="informasi.html">Informasi Kelas</a>
+      <a class="nav-active" href="pendaftaran.html">Pendaftaran</a>
+      <a href="login.html">Login</a>
+    </nav>
+    <a class="header-link" href="login.html">Sudah punya akun? <strong>Login</strong></a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">MULAI PERJALANAN BAHASAMU</p>
+      <h1>Temukan bahasa baru,<br><em>buka dunia baru.</em></h1>
+      <p class="intro-copy">Lengkapi formulir berikut untuk bergabung dengan kelas bahasa pilihanmu.</p>
+    </section>
+
+    <section class="registration-layout">
+      <aside class="side-note">
+        <span class="note-number">01 / 02</span>
+        <h2>Belajar dimulai dari satu langkah kecil.</h2>
+        <p>Pilih bahasa dan tingkat belajar yang sesuai dengan kemampuanmu saat ini. Informasi kelas dapat dilihat kembali sebelum mendaftar.</p>
+        <a href="informasi.html" class="text-link">Lihat informasi kelas <span aria-hidden="true">↗</span></a>
+        <div class="note-bottom">
+          <span class="note-line"></span>
+          <span>LANGUAGECLASS · 2026</span>
+        </div>
+      </aside>
+
+      <section class="form-panel" aria-labelledby="form-title">
+        <div class="form-heading">
+          <div>
+            <p class="eyebrow">FORMULIR PESERTA</p>
+            <h2 id="form-title">Pendaftaran peserta</h2>
+          </div>
+          <span class="required-note">* Wajib diisi</span>
+        </div>
+
+        <form id="registrationForm" novalidate>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="nama">Nama lengkap <span>*</span></label>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" autocomplete="name" required minlength="3">
+              <small class="field-error" id="namaError"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email <span>*</span></label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" required>
+              <small class="field-hint">Email digunakan sebagai username saat login.</small>
+              <small class="field-error" id="emailError"></small>
+            </div>
+
+            <div class="field">
+              <label for="whatsapp">Nomor WhatsApp <span>*</span></label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="08xxxxxxxxxx" autocomplete="tel" required pattern="[0-9+ -]{9,16}">
+              <small class="field-error" id="whatsappError"></small>
+            </div>
+
+            <div class="field">
+              <label for="bahasa">Bahasa yang dipilih <span>*</span></label>
+              <select id="bahasa" name="bahasa" required>
+                <option value="">Pilih bahasa</option>
+                <option value="Inggris">Bahasa Inggris</option>
+                <option value="Jepang">Bahasa Jepang</option>
+                <option value="Jerman">Bahasa Jerman</option>
+                <option value="Mandarin">Bahasa Mandarin</option>
+              </select>
+              <small class="field-error" id="bahasaError"></small>
+            </div>
+
+            <div class="field">
+              <label for="level">Tingkat kemampuan <span>*</span></label>
+              <select id="level" name="level" required>
+                <option value="">Pilih tingkat</option>
+                <option value="Beginner">Beginner — Pemula</option>
+                <option value="Elementary">Elementary — Dasar</option>
+                <option value="Intermediate">Intermediate — Menengah</option>
+              </select>
+              <small class="field-error" id="levelError"></small>
+            </div>
+
+            <div class="field">
+              <label for="password">Password <span>*</span></label>
+              <div class="password-wrap">
+                <input type="password" id="password" name="password" placeholder="Minimal 6 karakter" autocomplete="new-password" required minlength="6">
+                <button type="button" class="show-password" data-target="password" aria-label="Tampilkan password">Lihat</button>
+              </div>
+              <small class="field-error" id="passwordError"></small>
+            </div>
+
+            <div class="field">
+              <label for="konfirmasiPassword">Konfirmasi password <span>*</span></label>
+              <div class="password-wrap">
+                <input type="password" id="konfirmasiPassword" name="konfirmasiPassword" placeholder="Ulangi password" autocomplete="new-password" required>
+                <button type="button" class="show-password" data-target="konfirmasiPassword" aria-label="Tampilkan konfirmasi password">Lihat</button>
+              </div>
+              <small class="field-error" id="konfirmasiPasswordError"></small>
+            </div>
+          </div>
+
+          <label class="agreement">
+            <input type="checkbox" id="persetujuan" required>
+            <span>Saya memastikan data yang diisi sudah benar dan bersedia mengikuti ketentuan kelas.</span>
+          </label>
+          <small class="field-error agreement-error" id="persetujuanError"></small>
+
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+
+          <button type="submit" class="submit-button" id="submitButton">
+            <span>Daftar sekarang</span><span aria-hidden="true">↗</span>
+          </button>
+          <p class="login-prompt">Sudah terdaftar? <a href="login.html">Masuk ke akunmu</a></p>
+          <p class="demo-notice">Mode pembelajaran: data disimpan pada browser ini, bukan dikirim ke server.</p>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 LanguageClass</span>
+    <span>Learn a language. Open a world.</span>
+  </footer>
+</body>
+</html>
