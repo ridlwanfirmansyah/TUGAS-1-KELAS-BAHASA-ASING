@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login peserta LanguageClass">
+  <title>Login Peserta | LanguageClass</title>
+  <link rel="stylesheet" href="css/login.css">
+  <script src="js/login.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="LanguageClass beranda">
+      <span class="brand-mark">L</span>
+      <span>Language<span class="brand-accent">Class</span></span>
+    </a>
+    <a class="back-link" href="index.html">Kembali ke Home</a>
+  </header>
+
+  <main class="login-layout">
+    <section class="intro-panel">
+      <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+      <h1>Bahasa baru.<br><em>Peluang baru.</em></h1>
+      <p class="intro-copy">Masuk ke akun LanguageClass untuk melihat informasi kelas dan data pendaftaranmu.</p>
+      <div class="intro-note">
+        <span class="note-line"></span>
+        <p>Learn a language. Open a world.</p>
+      </div>
+    </section>
+
+    <section class="form-panel" aria-labelledby="login-title">
+      <div class="form-heading">
+        <p class="eyebrow">AREA PESERTA</p>
+        <h2 id="login-title">Selamat datang kembali.</h2>
+        <p>Masukkan username dan password yang digunakan saat mendaftar.</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" placeholder="Masukkan email pendaftaran" autocomplete="username" required>
+          <small class="field-hint">Username menggunakan alamat email saat pendaftaran.</small>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" placeholder="Masukkan password" autocomplete="current-password" required>
+            <button class="toggle-password" type="button" id="togglePassword" aria-label="Tampilkan password">Lihat</button>
+          </div>
+        </div>
+
+        <p class="form-message" id="formMessage" role="alert" aria-live="polite"></p>
+        <button class="submit-button" type="submit" id="loginButton">
+          <span id="buttonText">Masuk ke Akun</span>
+          <span aria-hidden="true">↗</span>
+        </button>
+      </form>
+
+      <p class="register-note">Belum mendaftar? <a href="pendaftaran.html">Daftar kelas</a></p>
+      <p class="demo-note">Simulasi pembelajaran: data akun dibaca dari penyimpanan browser. Tidak menggunakan server atau database.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 LanguageClass</span>
+    <span>Learn beyond language.</span>
+  </footer>
+</body>
+</html>
