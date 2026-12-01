@@ -110,25 +110,6 @@ main {
 .welcome .muted {
   margin-top: 15px;
 }
-.stamp {
-  width: 120px;
-  height: 120px;
-  flex: 0 0 120px;
-  border: 1px solid #cbb9b6;
-  border-radius: 50%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  color: var(--burgundy);
-  font-size: 9px;
-  letter-spacing: 2px;
-  transform: rotate(8deg);
-}
-.stamp strong {
-  font: 34px var(--serif);
-  margin: 5px;
-}
 .grid {
   display: grid;
   grid-template-columns: 0.8fr 1.45fr;
@@ -306,15 +287,6 @@ footer {
   }
   .welcome h1 {
     font-size: 40px;
-  }
-  .stamp {
-    width: 82px;
-    height: 82px;
-    flex-basis: 82px;
-    font-size: 7px;
-  }
-  .stamp strong {
-    font-size: 23px;
   }
   .class {
     padding: 23px 19px;

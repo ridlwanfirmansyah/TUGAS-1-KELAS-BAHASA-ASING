@@ -86,11 +86,8 @@ registrationForm.addEventListener("submit", async (event) => {
   submitButton.disabled = true;
   submitButton.querySelector("span").textContent = "Menyimpan data...";
 
-  // Simulasi proses penyimpanan secara asynchronous untuk tugas.
   await new Promise((resolve) => setTimeout(resolve, 500));
-
-  // Format objek disesuaikan dengan data yang dibaca oleh login.js.
-  // Satu akun demo disimpan pada browser ini.
+  
   const peserta = {
     nama: data.nama,
     email: data.email,

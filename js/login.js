@@ -87,12 +87,13 @@ loginForm.addEventListener("submit", async (event) => {
       return;
     }
 
-    // Token ini hanya token dummy untuk memenuhi simulasi tugas.
+    
     const tokenDummy = "languageclass-dummy-" + Date.now();
     sessionStorage.setItem(TOKEN_KEY, tokenDummy);
     sessionStorage.setItem("pesertaAktif", JSON.stringify({
       nama: hasil.peserta.nama || "",
       email: hasil.peserta.email || username,
+      whatsapp: hasil.peserta.whatsapp || "",
       bahasa: hasil.peserta.bahasa || "",
       level: hasil.peserta.level || ""
     }));
