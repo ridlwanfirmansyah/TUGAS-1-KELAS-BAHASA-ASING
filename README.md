@@ -70,6 +70,6 @@ LanguageClass/
 
 ## Repository dan GitHub Pages
 - Repository: https://github.com/ridlwanfirmansyah/TUGAS-1-KELAS-BAHASA-ASING
-- URL GitHub Pages: 
+- URL GitHub Pages: https://ridlwanfirmansyah.github.io/TUGAS-1-KELAS-BAHASA-ASING/
 
 
