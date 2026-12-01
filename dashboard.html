@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Peserta — LanguageClass</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <script src="js/dashboard.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="dashboard.html">
+        <span class="mark">L.</span>Language<span class="light">Class</span></a>
+      <nav>
+        <a class="active" href="dashboard.html">Dashboard</a>
+        <a href="informasi.html">Informasi Kelas</a>
+        <button id="logoutButton">Keluar ↗</button>
+      </nav>
+    </header>
+    <main>
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">AREA PESERTA · LANGUAGECLASS</p>
+          <h1>Selamat datang,<br /><em id="namaPeserta">Peserta</em>.</h1>
+          <p class="muted">
+            Semua informasi belajarmu dapat dilihat melalui halaman ini.
+          </p>
+        </div>
+        <div class="stamp">LEARN<strong>↗</strong>EXPLORE</div>
+      </section>
+      <section class="grid">
+        <article class="profile panel">
+          <p class="eyebrow">PROFIL PESERTA</p>
+          <div class="avatar" id="inisialPeserta">P</div>
+          <h2 id="namaProfil">Nama Peserta</h2>
+          <p class="muted" id="emailPeserta">email@example.com</p>
+          <hr />
+          <div class="detail">
+            <span>Nomor WhatsApp</span><strong id="whatsappPeserta">—</strong>
+          </div>
+          <div class="detail">
+            <span>Status akun</span><strong class="status">Terdaftar</strong>
+          </div>
+        </article>
+        <div class="right">
+          <article class="class panel">
+            <p class="eyebrow">KELAS SAYA</p>
+            <h2>Perjalanan belajarmu</h2>
+            <div class="class-info">
+              <div class="symbol">文</div>
+              <div>
+                <small>Bahasa pilihan</small>
+                <h3 id="bahasaPeserta">Belum dipilih</h3>
+                <p id="levelPeserta">Tingkat belum dipilih</p>
+              </div>
+            </div>
+            <hr />
+            <div class="detail">
+              <span>Program pembelajaran</span
+              ><strong class="status">Pendaftaran tersimpan</strong>
+            </div>
+          </article>
+          <article class="notice panel">
+            <div class="info">i</div>
+            <div>
+              <p class="eyebrow">INFORMASI</p>
+              <h2>Persiapkan langkah belajarmu.</h2>
+              <p class="muted">
+                Jadwal dan detail kelas dapat dilihat pada halaman Informasi
+                Kelas. Data kelas di dashboard berasal dari formulir
+                pendaftaran.
+              </p>
+              <a href="informasi.html">Lihat informasi kelas ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <p class="footnote">
+        Dashboard ini merupakan simulasi pembelajaran. Data akun tersimpan pada
+        browser yang digunakan.
+      </p>
+    </main>
+    <footer>
+      <span>© 2026 LanguageClass</span>
+      <span>Learn a language. Open a world.</span>
+    </footer>
+  </body>
+</html>
